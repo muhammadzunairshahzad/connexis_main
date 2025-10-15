@@ -1,0 +1,2 @@
+C:/Users/zain/Downloads/latest/customermobileapp-master/customermobileapp-master/customermobileapp-master/android/app/.cxx/RelWithDebInfo/1j34y1e2/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/zain/Downloads/latest/customermobileapp-master/customermobileapp-master/customermobileapp-master/android/app/.cxx/RelWithDebInfo/1j34y1e2/armeabi-v7a/CMakeFiles/rebuild_cache.dir

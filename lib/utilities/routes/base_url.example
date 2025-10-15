@@ -1,0 +1,13 @@
+class BaseUrl {
+//  static const String _baseUrl = 'https://panel-staging.connexis.tech/';
+  static const String _baseUrl = 'https://connexisapi.alpharages.net/';
+  static const String _prefix = 'api/bMK38z7WFfXR/client/';
+
+  static String getBaseUrl() {
+    return BaseUrl._baseUrl;
+  }
+
+  static String getUrl() {
+    return BaseUrl.getBaseUrl() + BaseUrl._prefix;
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "872388779894",
+    "firebase_url": "https://connexis-technologies.firebaseio.com",
+    "project_id": "connexis-technologies",
+    "storage_bucket": "connexis-technologies.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872388779894:android:f46b3ef0fe6576e3bf6457",
+        "android_client_info": {
+          "package_name": "com.aia.connexistechnologies"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "872388779894-267uok4jc24opmtjabifa9a1slt7acd6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKqoyowWC_4bXrm_L5zdJpX11TIlT0jco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "872388779894-267uok4jc24opmtjabifa9a1slt7acd6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872388779894:android:97a1438d083dd0dcbf6457",
+        "android_client_info": {
+          "package_name": "com.connexis.pushsms"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "872388779894-267uok4jc24opmtjabifa9a1slt7acd6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKqoyowWC_4bXrm_L5zdJpX11TIlT0jco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "872388779894-267uok4jc24opmtjabifa9a1slt7acd6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

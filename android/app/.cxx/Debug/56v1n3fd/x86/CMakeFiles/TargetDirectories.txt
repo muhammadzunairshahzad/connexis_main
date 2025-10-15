@@ -1,0 +1,2 @@
+C:/Users/zain/Downloads/latest/customermobileapp-master/customermobileapp-master/customermobileapp-master/android/app/.cxx/Debug/56v1n3fd/x86/CMakeFiles/edit_cache.dir
+C:/Users/zain/Downloads/latest/customermobileapp-master/customermobileapp-master/customermobileapp-master/android/app/.cxx/Debug/56v1n3fd/x86/CMakeFiles/rebuild_cache.dir
